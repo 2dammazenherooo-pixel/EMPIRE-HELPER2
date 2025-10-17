@@ -1,0 +1,202 @@
+{
+    "blood_vampires": {
+        "name": "\ud83e\ude78 Blood Vampires",
+        "color": 14423100,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "shadow_phantoms": {
+        "name": "\ud83d\udc7b Shadow Phantoms",
+        "color": 4915330,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "toxic_mutants": {
+        "name": "\u2623\ufe0f Toxic Mutants",
+        "color": 3329330,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "soul_collectors": {
+        "name": "\ud83d\udc80 Soul Collectors",
+        "color": 8421504,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "dark_warlocks": {
+        "name": "\ud83d\udd2e Dark Warlocks",
+        "color": 9055202,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "hellfire_demons": {
+        "name": "\ud83d\udd25 Hellfire Demons",
+        "color": 16729344,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "void_reapers": {
+        "name": "\u26ab Void Reapers",
+        "color": 0,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "ghost_apparitions": {
+        "name": "\u26aa Ghost Apparitions",
+        "color": 16119285,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "nightmare_creatures": {
+        "name": "\ud83c\udf08 Nightmare Creatures",
+        "color": 9699539,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "crystal_wraiths": {
+        "name": "\ud83d\udc8e Crystal Wraiths",
+        "color": 49151,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "inferno_lords": {
+        "name": "\ud83d\udd25 Inferno Lords",
+        "color": 16747520,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "frost_specters": {
+        "name": "\u2744\ufe0f Frost Specters",
+        "color": 8900331,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "lunar_cults": {
+        "name": "\ud83c\udf19 Lunar Cults",
+        "color": 12632256,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "eclipse_cults": {
+        "name": "\u2600\ufe0f Eclipse Cults",
+        "color": 16766720,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "forest_haunts": {
+        "name": "\ud83c\udf3f Forest Haunts",
+        "color": 25600,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "abyssal_horrors": {
+        "name": "\ud83c\udf0a Abyssal Horrors",
+        "color": 128,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "mountain_wraiths": {
+        "name": "\ud83c\udfd4\ufe0f Mountain Wraiths",
+        "color": 6908265,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "volcanic_demons": {
+        "name": "\ud83c\udf0b Volcanic Demons",
+        "color": 16737095,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "storm_horrors": {
+        "name": "\u26a1 Storm Horrors",
+        "color": 16766720,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    },
+    "cosmic_terrors": {
+        "name": "\ud83c\udf0c Cosmic Terrors",
+        "color": 9109643,
+        "members": [],
+        "pending": [],
+        "leader": null,
+        "lord_hands": [],
+        "created_at": null,
+        "vault": 0
+    }
+}

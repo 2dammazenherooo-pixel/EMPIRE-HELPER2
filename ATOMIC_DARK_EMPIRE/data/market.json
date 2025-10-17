@@ -1,0 +1,13 @@
+{
+    "offers": {
+        "offer_3073": {
+            "seller_id": 1131173873442889818,
+            "seller_name": "ATOMIC",
+            "item_name": "netherite",
+            "price": 1000,
+            "status": "waiting_admin",
+            "created_at": "2025-10-16T12:55:37.473000+00:00"
+        }
+    },
+    "transactions": {}
+}
